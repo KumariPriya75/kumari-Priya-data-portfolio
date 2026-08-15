@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-paper text-ink dark:bg-paper-dark dark:text-ink-dark font-body;
+}
+
+::selection {
+  background-color: #d9a404;
+  color: #12203b;
+}
+
+.bg-notebook {
+  background-image: linear-gradient(to right, #E4E9EC 1px, transparent 1px),
+    linear-gradient(to bottom, #E4E9EC 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.dark .bg-notebook {
+  background-image: linear-gradient(to right, #1C2833 1px, transparent 1px),
+    linear-gradient(to bottom, #1C2833 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.eyebrow {
+  @apply font-mono text-xs tracking-[0.2em] uppercase text-teal dark:text-teal-light;
+}
+
+.panel-border {
+  @apply border border-grid dark:border-grid-dark;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid #d9a404;
+  outline-offset: 2px;
+}
